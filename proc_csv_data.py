@@ -48,14 +48,14 @@ def main():
     fp = open(f_path,"a"); ##Write to file
     for i in range(0, nrow):
         rec = X[i]; ##X is a list of lists; rec is a list of values in the i-th row 
-        ##rec.pop(); ##Remove last value (non-numeric) from the list (or comment)
+        rec.pop(); ##Remove last value (non-numeric) from the list (or comment)
         fp.write(f"{rec} ");
         fp.write("\n");
         
     fp.close();
 
     
-    os.system('nano ' + f_path); ##Open the new file  
+    os.system('gedit ' + f_path); ##Open the new file  
     
     
     
